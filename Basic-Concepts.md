@@ -1,3 +1,1 @@
-# Basic Concepts Headline
-
-some concepts here.
+See the official [Basic Concepts](https://screentop.gg/learn/basic-concepts).
