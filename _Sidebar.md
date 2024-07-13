@@ -1,7 +1,7 @@
 # Getting Started
 
-* [[Navigation|Navigation]]
-* [[Basic Concepts|Basic Concepts]]
+* [[Navigation]]
+* [[Basic Concepts]]
 
 ## Components
 
