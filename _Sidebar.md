@@ -1,7 +1,7 @@
 # Overview
 
-* [[Basic Concepts|Basic Concepts]]
-* [[Other page|Basic Concepts]]
+## [[Basic Concepts|Basic Concepts]]
+## [[Other page|Basic Concepts]]
 
 # Basics
 
