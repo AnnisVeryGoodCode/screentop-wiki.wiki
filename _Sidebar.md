@@ -1,22 +1,24 @@
-# Overview
+# Getting Started
 
-## [[Welcome|Basic Concepts]]
+* [[Navigation|Navigation]]
+* [[Basic Concepts|Basic Concepts]]
 
-* [[Read this first|Basic Concepts]]
+## Components
 
-## [[Basic Concepts|Basic Concepts]]
-
-* [[Dropzones|Basic Concepts]]
-* [[Containers|Basic Concepts]]
+* [[Adding Components]]
+* [[Tiles]]
+* [[Containers]]
+* [[Dice]]
+* [[Counters]]
 
 # Recipes
 
 ## Beginner Recipes
 
-* [[Recipe 1|Basic Concepts]]
-* [[Recipe 2|Basic Concepts]]
+* [[Recipe 1]]
+* [[Recipe 2]]
 
 ## Advanced Recipes
 
-* [[Recipe 3|Basic Concepts]]
-* [[Recipe 4|Basic Concepts]]
+* [[Recipe 3]]
+* [[Recipe 4]]
